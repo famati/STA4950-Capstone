@@ -1,0 +1,55 @@
+---
+title: "STA4950"
+author: "Mia Daniels"
+date: "2026-01-21"
+output: pdf_document
+---
+
+```{r setup, include=FALSE}
+#US census GNV dataset
+library(haven)
+general <- read.csv("~/Downloads/GNVCSV.csv")
+View(general)
+```
+
+```{r}
+#Means of transportation to work 
+
+House <- read.csv("~/Downloads/means of transport to work.csv")
+```
+
+```{r}
+#Housing and demographic estimates 
+read.csv("~/Downloads/Housing and demo.csv")
+```
+
+```{r}
+# Educational Attainment 
+Edu <- read.csv("~/Downloads/Educational attainment.csv")
+
+```
+
+
+```{r}
+# School enrollment 
+Enroll <- read.csv("~/Downloads/School enrollment.csv")
+```
+
+```{r}
+#Citizenship status
+Cstatus <- read.csv("~/Downloads/Citizenship status GNV.csv")
+```
+
+```{r}
+#Detailed Cstatus
+
+DetCstatus <- read.csv("~/Downloads/Deatiled Cstatus.csv")
+```
+
+
+```{r}
+#Employment status
+
+EStatus <- read.csv("~/Downloads/Employment status.csv")
+```
+
